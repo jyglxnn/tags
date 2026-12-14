@@ -5,6 +5,153 @@
     --line: #333333;
     --text: #f2f2f2;
     --muted: #9a9a9a;
+    --accent: #670e94;
+}
+ 
+/* ---------- Reset ---------- */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body{
+    background-color: var(--background);
+    color: var(--text);
+    font-family: "DM Sans", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+ 
+a{
+    color: var(--text);
+    text-decoration: none;
+}
+ 
+a:hover{
+    color: var(--accent);
+}
+ 
+/* ---------- Page layout ---------- */
+.container{
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+ 
+/* ---------- Header (name) ---------- */
+.header{
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--line);
+}
+ 
+.header h1{
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 8px;
+}
+ 
+.header p{
+    color: var(--muted);
+}
+ 
+/* ---------- Content: contact on the left, the rest on the right ---------- */
+.content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+ 
+.side{
+    display: grid;
+    gap: 20px;
+}
+ 
+/* ---------- Cards ---------- */
+.card{
+    background-color: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 20px;
+}
+ 
+.card h3{
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: var(--accent);
+}
+ 
+/* ---------- Rows (label on the left, value on the right) ---------- */
+.row{
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px 0;
+    border-top: 1px solid var(--line);
+}
+ 
+.row span:first-child{
+    color: var(--muted);
+}
+ 
+.row span:last-child,
+.row a:last-child{
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+ 
+/* ---------- Social media links ---------- */
+.links{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+ 
+.links a{
+    padding: 8px 14px;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+}
+ 
+.links a:hover{
+    border-color: var(--accent);
+}
+ 
+/* ---------- Copy button ---------- */
+button{
+    width: 100%;
+    margin-top: 14px;
+    padding: 10px;
+    background-color: var(--accent);
+    color: #111111;
+    border: none;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+ 
+/* ---------- Phones: one column ---------- */
+@media (max-width: 700px){
+    .content{
+        grid-template-columns: 1fr;
+    }
+ 
+    .header h1{
+        font-size: 30px;
+    }
+}
+ /* ---------- Colors and fonts: change these first ---------- */
+:root{
+    --background: #191919;
+    --card: #242424;
+    --line: #333333;
+    --text: #f2f2f2;
+    --muted: #9a9a9a;
     --accent: #7fb88a;
 }
  

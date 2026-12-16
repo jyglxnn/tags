@@ -1,64 +1,128 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>jyglxnn</title>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="assets/styles.css">
-    </head>
-    <body>
-        <div class="container">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contact details, home address, and bank information for Joey Glenn Apawan Sildora, Technical and Network Support at University of Saint La Salle.">
+    <title>jyglxnn</title>
 
-            <div class="header">
-                <h1>Joey Glenn Apawan Sildora</h1>
-                <p>Technical and Network Support</p>
-            </div>
+    <!-- One clean font for the whole page -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&amp;display=swap" rel="stylesheet">
 
-            <div class="content">
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
 
-                <div class="card">
-                    <h3>Contact</h3>
-                    <div class="row"><span>Phone</span><a href="tel:+639916238896"><span class="value"> +63 991 6238 896 </span></a></div>
-                    <div class="row"><span>Email</span><a href="mailto:joeyglennsildora@gmail.com"> <span class="value"> joeyglennsildora@gmail.com </span></a></div>
-                </div>
+    <div class="page">
 
-                <div class="side">
+        <!-- ============ Centered header: initials placeholder, name, role ============ -->
+        <header class="intro">
+            <!-- Placeholder icon: first and last name initials -->
+            <div class="avatar" aria-hidden="true">JS</div>
 
-                    <div class="card">
-                        <h3>Social Media</h3>
-                        <div class="links">
-                            <a href="https://facebook.com/jyglxnn">Facebook</a>
-                            <a href="https://tiktok.com/@jyglnnsldr">TikTok</a>
-                            <a href="https://github.com/jyglxnn">GitHub</a>
+            <h1>Joey Glenn Apawan Sildora</h1>
+            <p class="role">
+                Technical and Network Support
+                <span>at University of Saint La Salle</span>
+            </p>
+        </header>
+
+        <main class="grid">
+
+            <!-- ============ Contact ============ -->
+            <section class="card contact" aria-labelledby="contact-title">
+                <h2 id="contact-title">Contact</h2>
+
+                <dl>
+                    <div class="row">
+                        <dt>Phone</dt>
+                        <dd><a href="tel:+639916238896">+63 991 6238 896</a></dd>
+                    </div>
+                    <div class="row">
+                        <dt>Email</dt>
+                        <dd><a href="mailto:joeyglennsildora@gmail.com">joeyglennsildora@gmail.com</a></dd>
+                    </div>
+                    <div class="row">
+                        <dt>Home address</dt>
+                        <dd>Villa Angeles, Barangay Estefania, Bacolod City, Negros Occidental</dd>
+                    </div>
+                </dl>
+            </section>
+
+            <!-- ============ Bank information: all banks listed in one card ============ -->
+            <section class="card bank" aria-labelledby="bank-title">
+                <h2 id="bank-title">Bank Information</h2>
+
+                <!-- Bank 1: main account -->
+                <div class="bank-entry">
+                    <dl>
+                        <div class="row">
+                            <dt>Bank</dt>
+                            <dd>Bank of the Philippine Islands</dd>
                         </div>
-                    </div>
-
-                    <div class="card">
-                        <h3>Bank Information</h3>
-                        <div class="row"><span>Bank</span><span class="value">Bank of the Philippine Islands</span></div>
-                        <div class="row"><span>Account name</span><span class="value">Joey Glenn Sildora</span></div>
-                        <div class="row"><span>Account number</span><span class="value" id="account">4069691669</span></div>
-                        <button id="copy">Copy account number</button>
-                    </div>
-
+                        <div class="row">
+                            <dt>Account name</dt>
+                            <dd>Joey Glenn Sildora</dd>
+                        </div>
+                        <div class="row">
+                            <dt>Account number</dt>
+                            <dd class="account-number" title="Click to select the account number">4069 6916 69</dd>
+                        </div>
+                    </dl>
                 </div>
-            </div>
-        </div>
 
-        <script>
-            var button = document.getElementById("copy");
-            var account = document.getElementById("account");
+                <!-- Bank 2: placeholder (replace the italic text) -->
+                <div class="bank-entry">
+                    <dl>
+                        <div class="row">
+                            <dt>Bank</dt>
+                            <dd class="placeholder-value">GOtyme</dd>
+                        </div>
+                        <div class="row">
+                            <dt>Account name</dt>
+                            <dd class="placeholder-value">Joey Glenn Sildora</dd>
+                        </div>
+                        <div class="row">
+                            <dt>Account number</dt>
+                            <dd class="account-number placeholder-value">0154 3703 9870</dd>
+                        </div>
+                    </dl>
+                </div>
 
-            button.addEventListener("click", function(){
-                var number = account.textContent.replace(/ /g, "");
-                navigator.clipboard.writeText(number).then(function(){
-                    button.textContent = "Copied";
-                    setTimeout(function(){ button.textContent = "Copy account number"; }, 1500);
-                });
-            });
-        </script>
-    </body>
+                <!-- Bank 3: placeholder (replace the italic text) -->
+                <div class="bank-entry">
+                    <dl>
+                        <div class="row">
+                            <dt>Bank</dt>
+                            <dd class="placeholder-value">GCash</dd>
+                        </div>
+                        <div class="row">
+                            <dt>Account name</dt>
+                            <dd class="placeholder-value">Joey Glenn Sildora</dd>
+                        </div>
+                        <div class="row">
+                            <dt>Account number</dt>
+                            <dd class="account-number placeholder-value">63991 6238 896</dd>
+                        </div>
+                    </dl>
+                </div>
+            </section>
+
+            <!-- ============ Social media ============ -->
+            <section class="card social" aria-labelledby="social-title">
+                <h2 id="social-title">Social Media</h2>
+
+                <div class="links">
+                    <a href="https://facebook.com/jyglxnn" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    <a href="https://tiktok.com/@jyglnnsldr" target="_blank" rel="noopener noreferrer">TikTok</a>
+                    <a href="https://github.com/jyglxnn" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+</body>
 </html>
